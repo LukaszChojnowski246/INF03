@@ -1,0 +1,69 @@
+body{
+    flex-direction: column;
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav{
+    background-color: maroon;
+    color: white;
+    margin: 10px;
+}
+
+footer{
+    background-color: maroon;
+    color: white;
+    margin: 10px;
+}
+
+.lewy{
+    height: 500px;
+    width: 50%;
+    background-color: lightsalmon;
+}
+
+.prawy{
+    height: 500px;
+    width: 50%;
+    background-color: darksalmon;
+}
+main{
+    display: flex;
+}
+#glowne{
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+table{
+    border: 1px solid;
+    width: 85%;
+    margin: none;
+}
+
+li{
+    list-style: none;
+}
+button{
+    background-color: maroon;
+    color: white;
+    margin-left: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+}
+button:hover {
+    background-color: white;
+    color: maroon;
+}
