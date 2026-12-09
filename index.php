@@ -19,13 +19,12 @@
         <section class="lewy">
         <h2>Personel</h2>
         <form action="#">
-            <label for="kropka">Policjant</label>
             <input type="radio" id="kropka" name="kropka"  checked>
-            <label for="kropka2">Ratownik</label>
+            <label for="kropka">Policjant</label>
             <input type="radio" id="kropka2" name="kropka">
+            <label for="kropka2">Ratownik</label>
             <button>
                 Pokaż
-
             </button>
         </form>
         <table>

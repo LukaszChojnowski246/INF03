@@ -6,13 +6,14 @@ body{
 nav{
     background-color: maroon;
     color: white;
-    margin: 10px;
+    padding: 10px;
 }
+
 
 footer{
     background-color: maroon;
     color: white;
-    margin: 10px;
+    padding: 10px;
 }
 
 .lewy{
@@ -27,11 +28,11 @@ footer{
     background-color: darksalmon;
 }
 main{
-    display: flex;
+    
+    
 }
 #glowne{
     display: flex;
-    flex-direction: column;
 }
 
 h1{
